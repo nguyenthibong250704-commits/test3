@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include <DHT.h>
 
-// Định nghĩa chân GPIO4 cho chân data của DHT11
+// aaaaaaaaaaaaaa
 #define DHTPIN 4     // Chân GPIO4 trên ESP32
 #define DHTTYPE DHT11   // Loại cảm biến DHT11
 
